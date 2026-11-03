@@ -36,7 +36,7 @@ Compatible Versions:
 
 - Documentation Hub - <a href="https://www.dna-evolutions.com/docs/getting-started" target="_blank">dna-evolutions.com/docs/getting-started</a>
 - Special features - <a href="https://dna-evolutions.com/docs/learn-and-explore/special/special_features" target="_blank">Overview of special features</a>
-- Nexus repository - <a href="https://nexus.dna-evolutions.net" target="_blank">nexus.dna-evolutions.net</a>
+- Maven repository - <a href="https://repo.dna-evolutions.com/releases" target="_blank">repo.dna-evolutions.com/releases</a>
 - Our official JavaDocs 		- <a href="https://public.javadoc.dna-evolutions.com" target="_blank">public.javadoc.dna-evolutions.com</a>
 - Our YouTube channel - <a href="https://www.youtube.com/channel/UCzfZjJLp5Rrk7U2UKsOf8Fw" target="_blank">DNA Tutorials</a>
 - TourOptimizer server guide - <a href="https://dna-evolutions.com/docs/learn-and-explore/rest/rest-server-touroptimizer" target="_blank">REST server documentation</a>
